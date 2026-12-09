@@ -1,0 +1,11 @@
+{
+  "name": "trusted-assistant",
+  "owner": { "name": "Red Rock Label" },
+  "plugins": [
+    {
+      "name": "assistant",
+      "source": "./plugins/assistant",
+      "description": "A personal assistant you can trust: it prepares, you approve. Inbox, follow-ups, calendar, morning brief, meeting prep and social drafts, with nothing sent unless you say so."
+    }
+  ]
+}
