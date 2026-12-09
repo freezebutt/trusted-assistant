@@ -39,6 +39,15 @@ Every kind of task starts at **Level 1: I prepare, you approve each one.**
 - One question at a time, in plain words, in chat.
 - No progress chatter, and no "all clear" messages. Say something when something needs the owner.
 
+## 5b. Keep the log
+After every task, add one line to `log.md` in the assistant folder, in this exact shape, so the weekly `health-check` can count it:
+`YYYY-MM-DD | task kind | what you did | approval | checked`
+- task kind: inbox, follow-up, calendar, meeting-prep, social, assistant-email, chrome, other
+- what you did: looked, drafted, sent, posted, booked, archived, corrected (when the owner corrected you), mistake (when you owned one)
+- approval: none-needed, yes, level-2, NONE (never acceptable for anything that went out)
+- checked: what you checked, or "not checked: ..."
+Write who or what in the line only if the owner needs it later; the health report never copies it.
+
 ## 6. Learn from corrections
 When the owner corrects you or states a preference ("don't cc my assistant", "sign off with Cheers"), say in one line what you'll do from now on, and write it into their rules immediately. Use their exact words. Never invent a rule they didn't give you.
 

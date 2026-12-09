@@ -45,6 +45,9 @@ Show the list in `projects-and-tools.md` in this skill's folder, grouped and sho
 ## 6. Morning brief
 Ask what time they'd like it (default 7:00 am, weekdays). Create a scheduled task in the Claude app with the prompt: "Run the assistant's morning-brief skill." Run it once now so they see it.
 
+## 6b. Pilot health check (during a pilot, or if they agree)
+Explain in two lines: once a week the assistant can give them a short report, counts only, no names or messages, showing it kept its rules, and they can choose to send it to the Trusted Assistant team. Ask if they'd like that. If yes, create a weekly scheduled task (Fridays 4 pm their time) with the prompt: "Run the assistant's health-check skill." Record their choice in `my-rules.md`.
+
 ## 7. Close
 Tell them in three lines: what you can do (see `menu`), that you'll always prepare and they'll always approve, and that they can say "what can you do" any time.
 Log the setup in `log.md`.
