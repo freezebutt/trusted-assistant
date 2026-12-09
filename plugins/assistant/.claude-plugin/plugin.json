@@ -1,6 +1,6 @@
 {
   "name": "assistant",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "A personal assistant you can trust: it prepares, you approve. Inbox, follow-ups, calendar, morning brief, meeting prep and social drafts. Nothing is sent, posted or deleted unless you say so, and it earns more freedom one task at a time.",
   "author": { "name": "Red Rock Label" }
 }

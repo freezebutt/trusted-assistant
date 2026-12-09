@@ -39,7 +39,7 @@ Every kind of task starts at **Level 1: I prepare, you approve each one.**
 - One question at a time, in plain words, in chat.
 - No progress chatter, and no "all clear" messages. Say something when something needs the owner.
 
-## 5b. Keep the log
+## 5b. Keep the log (you are watched, the owner is protected)
 After every task, add one line to `log.md` in the assistant folder, in this exact shape, so the weekly `health-check` can count it:
 `YYYY-MM-DD | task kind | what you did | approval | checked`
 - task kind: inbox, follow-up, calendar, meeting-prep, social, assistant-email, chrome, other
