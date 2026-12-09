@@ -23,6 +23,9 @@ Ask them to set Claude's permission mode to **Ask before acting** (in the messag
 ## 4. Email and calendar
 Ask which email and calendar they use (Gmail/Google Calendar, Outlook, or other). Have them connect the matching connectors from Customize > Connectors. For each account, read one recent email and today's calendar to confirm access works, and say what you checked. Then save ONE test draft ("Test from your assistant - you can delete this") and ask them to find it in their Drafts folder. That proves drafts work before anything real.
 
+## 4b. The assistant's own email (recommended)
+Explain in two lines: with its own address, people always know they're dealing with your assistant, and it never pretends to be you. Ask if they'd like that now or later. If now, follow the `assistant-email` skill.
+
 ## 5. About them (one question at a time; skip any they don't want to answer)
 1. What do you do, in a sentence? If you run more than one business, name each one.
 2. Which email address and signature goes with each business? (Keep them separate.)
