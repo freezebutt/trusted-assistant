@@ -29,7 +29,7 @@ Exactly this shape, nothing personal in it:
 ```
 Trusted Assistant health report
 Week ending: YYYY-MM-DD
-Version: (plugin version)
+Version: 0.2.0
 Tasks: inbox 0, follow-up 0, calendar 0, meeting prep 0, social 0, assistant email 0, Chrome 0, other 0
 Drafts prepared: 0
 Went out: with a yes 0 | Level 2 0 | WITHOUT APPROVAL 0
